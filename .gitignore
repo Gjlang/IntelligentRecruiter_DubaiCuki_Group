@@ -1,0 +1,104 @@
+# =========================
+# ENV / SECRET FILES
+# =========================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# ENV files - never push credentials
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# =========================
+# DATABASE / BACKUPS
+# =========================
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+*.backup
+database/backups/
+backup/
+backups/
+dumps/
+
+# =========================
+# LARAVEL / PHP
+# =========================
+vendor/
+**/vendor/
+storage/logs/
+**/storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+bootstrap/cache/*.php
+**/bootstrap/cache/*.php
+
+# =========================
+# NODE / FRONTEND
+# =========================
+node_modules/
+**/node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+dist/
+build/
+public/build/
+**/public/build/
+
+# =========================
+# PYTHON
+# =========================
+venv/
+**/venv/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+**/.pytest_cache/
+
+# =========================
+# LANGGRAPH / GENERATED CACHE
+# =========================
+.langgraph_api/
+**/.langgraph_api/
+
+# =========================
+# OS / ZIP EXTRACTION FILES
+# =========================
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# LOGS
+# =========================
+*.log
+
+# =========================
+# PRIVATE KEYS / CERTIFICATES
+# =========================
+*.pem
+*.key
+*.crt
+*.p12
